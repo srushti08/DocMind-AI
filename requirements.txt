@@ -1,0 +1,7 @@
+google-genai
+pymongo[srv]
+langchain-community
+langchain-text-splitters
+pypdf
+python-dotenv
+certifi
