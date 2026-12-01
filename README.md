@@ -1,5 +1,5 @@
-# DocMind AI
-DocMind AI is a command-line based Retrieval-Augmented Generation (RAG) system that enables question answering over PDF documents. It leverages Google Gemini embeddings and MongoDB Atlas Vector Search to retrieve relevant document chunks and generate accurate, context-aware responses.
+# DocRAG AI
+DocRAG AI is a command-line based Retrieval-Augmented Generation (RAG) system that enables question answering over PDF documents. It leverages Google Gemini embeddings and MongoDB Atlas Vector Search to retrieve relevant document chunks and generate accurate, context-aware responses.
 
 The project has the following features :
 
